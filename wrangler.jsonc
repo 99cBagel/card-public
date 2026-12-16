@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "card-catalog",
+  "compatibility_date": "2025-01-01",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    { "pattern": "card.keeg.uk/catalog", "zone_name": "keeg.uk" },
+    { "pattern": "card.keeg.uk/catalog/*", "zone_name": "keeg.uk" }
+  ]
+}

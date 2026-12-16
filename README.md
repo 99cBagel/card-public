@@ -27,3 +27,7 @@ The year lives in the campaign folder. Never overwrite a published file; a new v
 ## Campaigns
 
 - [2026 launch](campaigns/2026-launch/README.md)
+
+## Published links
+
+- [published-links.md](published-links.md)

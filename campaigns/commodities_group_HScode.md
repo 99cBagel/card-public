@@ -4,6 +4,26 @@ HS codes are the 6-digit international headings; the US (HTS) and China extend t
 
 Importers are well-known US/Canadian companies importing these products, from general knowledge — not verified against customs records for each code. Confirm on ImportYeti (free US bill-of-lading search), Panjiva or ImportGenius before outreach. 🇨🇦 = Canadian company.
 
+## 🍚 Food & Groceries
+Asian-food importers/distributors and Asian grocery chains are the realistic channel for Taiwan/China food exporters; the national broadline distributors are listed for scale but rarely take a cold small supplier. Annotations: JFC International (California, private — Kikkoman subsidiary, est. $100-500M); Wismettac Asian Foods (California, Nishimoto group, est. $500M-1B); Rhee Bros (Maryland, private, est. $100-500M); Atalanta Corporation (New Jersey, private, est. $1B+).
+
+| Product | HS code | Lead importers | Retail outlets |
+|---|---|---|---|
+| Rice | 1006.30 | JFC International; Wismettac Asian Foods | 99 Ranch Market; H Mart |
+| Edible oils (sesame etc.) | 1515.50 / 1515.90 | JFC International; Rhee Bros | H Mart; 99 Ranch Market |
+| Frozen foods / prepared meals | 2106.90 | Wismettac Asian Foods; Rhee Bros | H Mart; Lotte Plaza Market |
+| Seafood (frozen fish, shrimp) | 0304.xx / 0306.17 | Wismettac Asian Foods; JFC International | 99 Ranch Market; Uwajimaya |
+| Natural honey | 0409.00 | Dutch Gold Honey; JFC International | Walmart; H Mart |
+| Preserved / candied fruit | 2006.00 / 2008.xx | JFC International; Rhee Bros | 99 Ranch Market; H Mart |
+| Jelly, snacks, rice crackers | 1704.90 / 1905.90 | JFC International; Wismettac Asian Foods | H Mart; 99 Ranch Market |
+| Poultry / meat products | 0207.xx | Rhee Bros; Wismettac Asian Foods | H Mart; Lotte Plaza Market |
+| Sauces & seasonings | 2103.xx | JFC International; Atalanta Corporation | 99 Ranch Market; Walmart |
+| Noodles (incl. instant) | 1902.30 | JFC International; Rhee Bros | H Mart; 99 Ranch Market |
+| Tea | 0902.xx | JFC International; Wismettac Asian Foods | Uwajimaya; H Mart |
+| General Asian groceries | 2106.90 | JFC International; Wismettac Asian Foods; Rhee Bros | H Mart; 99 Ranch Market; Uwajimaya; Lotte Plaza Market |
+| National broadline distribution | — | Sysco (Texas, public, ~$79B); US Foods (Illinois, public, ~$38B); Performance Food Group (Virginia, public, ~$63B); UNFI (Rhode Island, public, ~$31B); Dot Foods (Illinois, private) | National chains & foodservice (hard entry for new small suppliers) |
+| Specialty / natural grocery | — | KeHE Distributors (Illinois, employee-owned); Goya Foods (New Jersey, private, est. $1.5B+, Hispanic foods) | Natural & specialty grocery stores |
+
 ## 🎁 Gifts & Premiums
 | Product | HS code | Lead importers | Retail outlets |
 |---|---|---|---|

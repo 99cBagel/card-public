@@ -40,8 +40,8 @@ Two formats: **hook** (lead 15–20s + hook-master tail) and **短剧** (acted T
   - Simplified: 「贺卡：AI制卡，发送到我们的服务器，在美国印刷，美国邮件送达」
   - Traditional: 「賀卡：AI製卡，發送到我們的服務器，在美國印刷，美國郵件送達」
   - Ending card also carries 一张2美元 / 一張2美元
-- **Logo or not:** YouTube = logo end card yes. Bilibili = no logo.
-- **Website or not:** YouTube = website OK. Bilibili = no website, no business info in the tail.
+- **Logo or not:** YouTube = logo end card yes. Bilibili = **no logo anywhere in the video** (platform rule).
+- **Website or not:** YouTube = website OK. Bilibili = **no web URL anywhere in the video** (platform rule) — no website, no business info, in any scene or the tail.
 
 ### Delivery platforms
 

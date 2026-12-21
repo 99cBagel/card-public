@@ -136,6 +136,23 @@ Asian-food importers/distributors and Asian grocery chains are the realistic cha
 | Stickers | 4911.99 / 3919.90 | Check ImportYeti | Michaels; Barnes & Noble |
 | Pins, badges | 7117.xx / 8308.90 | Loungefly (Funko); Hot Topic | Hot Topic; BoxLunch |
 
+## 🐾 Pet Food & Supplies
+Pet food is HS Chapter 23 (prepared animal feed), not human food. PetSmart, Petco and Chewy import their own private-label lines directly; the big distributors (Phillips Pet Food & Supplies, Animal Supply Co, Pet Food Experts) are the realistic channel for independent pet stores. FDA regulates pet food imports — facility registration and prior notice apply.
+
+| Product | HS code | Lead importers | Retail outlets |
+|---|---|---|---|
+| Dog & cat food (retail pack) | 2309.10 | PetSmart; Petco (own private label) | PetSmart; Petco; Walmart |
+| Dog treats & chews | 2309.10 | Phillips Pet Food & Supplies; PetEdge | Petco; Pet Supplies Plus; Tractor Supply |
+| Rawhide chews | 4205.00 | PetEdge; Animal Supply Co | PetSmart; Walmart |
+| Bird / small-animal feed | 2309.90 | Animal Supply Co; Pet Food Experts | Petco; independent pet stores |
+| Cat litter | 2508.10 | Walmart; Costco (own import) | Walmart; Costco; PetSmart |
+| Collars, leashes, harnesses | 4201.00 | PetEdge; PetSmart | PetSmart; Petco; Chewy |
+| Pet toys | 9503.00 | Petmate; PetEdge | Walmart; Target; Petco |
+| Pet beds | 9404.90 | PetEdge; Chewy (private label) | Chewy; Petco; HomeGoods |
+| Pet carriers & crates | 4202.92 / 3926.90 | Petmate; PetEdge | PetSmart; Walmart; Chewy |
+| Aquariums & fish supplies | 7013.99 / 3926.90 | Central Garden & Pet; Spectrum Brands (Tetra/Marineland) | PetSmart; Petco |
+| Grooming brushes & tools | 9603.29 | PetEdge; Safari (Coastal Pet) | Petco; Pet Supplies Plus |
+
 ## Notes
 - Home Depot, Lowe's, Walmart, Harbor Freight, Canadian Tire, Staples, Office Depot and Hot Topic import their own private-label goods directly, so where they appear as importer, importer and retail outlet are the same buyer.
 - Big-box chains (Walmart, Home Depot, Target, Costco) usually buy through their own sourcing offices or approved vendors. Mid-size chains (Five Below, HomeGoods, Michaels, Hot Topic, Dollarama) are often easier for a new supplier to reach first.
